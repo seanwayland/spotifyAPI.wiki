@@ -14,6 +14,9 @@ https://openweathermap.org/history
 
 TO DO: 
 
+sample api calls for bls.gov .. create .py or notebook 
+sample api calls for historical weather data like yearly average temp 
+
 
 IN PROGRESS: 
 
