@@ -8,6 +8,10 @@ https://developer.spotify.com/documentation/web-api/reference-beta/#endpoint-get
 
 https://github.com/kevinschaich/billboard/tree/master/data/years
 
+https://www.bls.gov/developers/
+
+https://openweathermap.org/history
+
 TO DO: 
 
 
